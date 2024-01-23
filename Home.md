@@ -426,6 +426,66 @@ fn main () {
 > }
 > ```
 
+## MathJax (directly supported since 14 Nov 2023)
+> [!NOTE]
+> This is a note.
+> $\LaTeX$
+
+> [!NOTE]
+> This is a note.\
+> $\LaTeX$
+
+> [!NOTE]
+> This is a note.<br>
+> $\LaTeX$
+
+> [!NOTE]
+> $\LaTeX$
+
+> [!NOTE]
+> Here is $\LaTeX$.
+
+> [!NOTE]
+> This is a note.
+> $$\LaTeX$$
+
+> [!NOTE]
+> This is a note.\
+> $$\LaTeX$$
+
+> [!NOTE]
+> This is a note.<br>
+> $$\LaTeX$$
+
+> [!NOTE]
+> $$\LaTeX$$
+
+> [!NOTE]
+> Here is $$\LaTeX$$.
+
+> [!NOTE]<br>This is a one-liner note.<br>$\LaTeX$
+
+> [!NOTE]<br>$\LaTeX$
+
+> [!NOTE]<br>Here is $\LaTeX$.
+
+> [!NOTE]<br>This is a one-liner note.<br>$$\LaTeX$$
+
+> [!NOTE]<br>$$\LaTeX$$
+
+> [!NOTE]<br>Here is $$\LaTeX$$.
+
+> [!NOTE]
+> This is a note.
+> ```math
+> \LaTeX
+> ```
+
+> [!NOTE]
+> ```math
+> \LaTeX
+> ```
+
 ## list
 
 ### alerts in lists (broken since 14 Nov 2023)
@@ -740,7 +800,7 @@ fn main () {
     > [!NOTE]
     > - [x] This is a task list directly in an alert.
 
-## table
+## table (GitHub Flavored Markdown)
 
 ### tables in alerts
 > [!NOTE]
@@ -789,3 +849,1256 @@ fn main () {
 > | > [!NOTE]<br>This is a note. | > [!NOTE]<br>This is a note. | > [!NOTE]<br>This is a note. |
 > | > [!IMPORTANT]<br>This is important. | > [!IMPORTANT]<br>This is important. | > [!IMPORTANT]<br>This is important. |
 > | > [!WARNING]<br>This is a warning. | > [!WARNING]<br>This is a warning. | > [!WARNING]<br>This is a warning. |
+
+## `<table>`
+
+### `<table>` in alerts
+> [!NOTE]
+> This is a note.
+> <table>
+> <tr>
+> <td>
+> This is inside `\<table\>\<tr\>\<td\>`.
+> </td>
+> </tr>
+> </table>
+
+> [!NOTE]
+> <table>
+> <tr>
+> <td>
+> This is inside `\<table\>\<tr\>\<td\>`.
+> </td>
+> </tr>
+> </table>
+
+> [!NOTE]
+> <table><tr><td>This is inside `\<table\>\<tr\>\<td\>`.</td></tr></table>
+
+> [!NOTE]<br>This is a one-liner note.<br><table><tr><td>This is inside `<table><tr><td>`.</td></tr></table>
+
+> [!NOTE]<br>This is a one-liner note.<table><tr><td>This is inside `<table><tr><td>`.</td></tr></table>
+
+> [!NOTE]<br><table><tr><td>This is inside `<table><tr><td>`.</td></tr></table>
+
+> [!NOTE]
+> This is a note.
+> <table>
+> <tr>
+> This is inside `\<table\>\<tr\>`.
+> </tr>
+> </table>
+
+> [!NOTE]
+> <table>
+> <tr>
+> This is inside `\<table\>\<tr\>`.
+> </tr>
+> </table>
+
+> [!NOTE]
+> <table><tr>This is inside `\<table\>\<tr\>`.</tr></table>
+
+> [!NOTE]<br>This is a one-liner note.<br><table><tr>This is inside `<table><tr>`.</tr></table>
+
+> [!NOTE]<br>This is a one-liner note.<table><tr>This is inside `<table><tr>`.</tr></table>
+
+> [!NOTE]<br><table><tr>This is inside `<table><tr>`.</tr></table>
+
+> [!NOTE]
+> This is a note.
+> <table>
+> This is inside `\<table\>`.
+> </table>
+
+> [!NOTE]
+> <table>
+> This is inside `\<table\>`.
+> </table>
+
+> [!NOTE]
+> <table>This is inside `\<table\>`.</table>
+
+> [!NOTE]<br>This is a one-liner note.<br><table>This is inside `<table>`.</table>
+
+> [!NOTE]<br>This is a one-liner note.<table>This is inside `<table>`.</table>
+
+> [!NOTE]<br><table>This is inside `<table>`.</table>
+
+> [!NOTE]
+> <table>
+> <thead>
+> <tr>
+> <th>Header 1</th>
+> <th>Header 2</th>
+> </tr>
+> </thead>
+> <tbody>
+> <tr>
+> <td>a</td>
+> <td>b</td>
+> </tr>
+> <tr>
+> <td>c</td>
+> <td>d</td>
+> </tr>
+> </tbody>
+> </table>
+
+> [!NOTE]<br><table><thead><tr><th>Header 1</th><th>Header 2</th></tr></thead><tbody><tr><td>a</td><td>b</td></tr><tr><td>c</td><td>d</td></tr></tbody></table>
+
+> [!NOTE]
+> <table>
+> <tr>
+> <th>Header 1</th>
+> <th>Header 2</th>
+> </tr>
+> <tr>
+> <td>a</td>
+> <td>b</td>
+> </tr>
+> <tr>
+> <td>c</td>
+> <td>d</td>
+> </tr>
+> </table>
+
+> [!NOTE]<br><table><tr><th>Header 1</th><th>Header 2</th></tr><tr><td>a</td><td>b</td></tr><tr><td>c</td><td>d</td></tr></table>
+
+> [!NOTE]
+> <table>
+> <thead>
+> <tr>
+> <th align="left">Left</th>
+> <th align="center">Center</th>
+> <th align="right">Right</th>
+> </tr>
+> </thead>
+> <tbody>
+> <tr>
+> <td align="left">abcdefg</td>
+> <td align="center">abcdefg</td>
+> <td align="right">abcdefg</td>
+> </tr>
+> <tr>
+> <td align="left">1234</td>
+> <td align="center">1234</td>
+> <td align="right">1234</td>
+> </tr>
+> </tbody>
+> </table>
+
+> [!NOTE]<br><table><thead><tr><th align="left">Left</th><th align="center">Center</th><th align="right">Right</th></tr></thead><tbody><tr><td align="left">abcdefg</td><td align="center">abcdefg</td><td align="right">abcdefg</td></tr><tr><td align="left">1234</td><td align="center">1234</td><td align="right">1234</td></tr></tbody></table>
+
+> [!NOTE]
+> <table>
+> <thead>
+> <tr>
+> <th align="left">Left</th>
+> <th align="center">Center</th>
+> <th align="right">Right</th>
+> </tr>
+> </thead>
+> <tbody>
+> <tr>
+> <td>abcdefg</td>
+> <td>abcdefg</td>
+> <td>abcdefg</td>
+> </tr>
+> <tr>
+> <td>1234</td>
+> <td>1234</td>
+> <td>1234</td>
+> </tr>
+> </tbody>
+> </table>
+
+> [!NOTE]<br><table><thead><tr><th align="left">Left</th><th align="center">Center</th><th align="right">Right</th></tr></thead><tbody><tr><td>abcdefg</td><td>abcdefg</td><td>abcdefg</td></tr><tr><td>1234</td><td>1234</td><td>1234</td></tr></tbody></table>
+
+> [!NOTE]
+> <table>
+> <thead>
+> <tr>
+> <th>Header 1</th>
+> <th>Header 2</th>
+> <th>Header 3</th>
+> </tr>
+> </thead>
+> <tbody>
+> <tr>
+> <td align="left">abc</td>
+> <td align="center">abc</td>
+> <td align="right">abc</td>
+> </tr>
+> <tr>
+> <td align="right">1234</td>
+> <td align="center">1234</td>
+> <td align="left">1234</td>
+> </tr>
+> </tbody>
+> </table>
+
+> [!NOTE]<br><table><thead><tr><th>Header 1</th><th>Header 2</th><th>Header 3</th></tr></thead><tbody><tr><td align="left">abc</td><td align="center">abc</td><td align="right">abc</td></tr><tr><td align="right">1234</td><td align="center">1234</td><td align="left">1234</td></tr></tbody></table>
+
+### alerts in `<table>`
+
+<table>
+<tr>
+<td>
+> [!NOTE]
+> This is a note.
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+> [!NOTE]
+> This is a note.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+> [!NOTE]<br>This is a one-liner note.
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+> [!NOTE]<br>This is a one-liner note.
+
+</td>
+</tr>
+</table>
+
+<table><tr><td>> [!NOTE]<br>This is a one-liner note.</td></tr></table>
+
+<table>
+<tr>
+> [!NOTE]
+> This is a note.
+</tr>
+</table>
+
+<table>
+<tr>
+
+> [!NOTE]
+> This is a note.
+
+</tr>
+</table>
+
+<table>
+<tr>
+> [!NOTE]<br>This is a one-liner note.
+</tr>
+</table>
+
+<table>
+<tr>
+
+> [!NOTE]<br>This is a one-liner note.
+
+</tr>
+</table>
+
+<table><tr>> [!NOTE]<br>This is a one-liner note.</tr></table>
+
+<table>
+> [!NOTE]
+> This is a note.
+</table>
+
+<table>
+
+> [!NOTE]
+> This is a note.
+
+</table>
+
+<table>
+> [!NOTE]<br>This is a one-liner note.
+</table>
+
+<table>
+
+> [!NOTE]<br>This is a one-liner note.
+
+</table>
+
+<table>> [!NOTE]<br>This is a one-liner note.</table>
+
+<table>
+<tr>
+<td>
+
+> [!NOTE]
+> This is a note.
+> <table>
+> <tr>
+> <td>
+> This is inside `\<table\>\<tr\>\<td\>`.
+> </td>
+> </tr>
+> </table>
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+> [!NOTE]<br>This is a note.<br><table><tr><td>This is inside `<table><tr><td>`.</td></tr></table>
+
+</td>
+</tr>
+</table>
+
+<table>
+<thead>
+<tr>
+<th>NOTE</th>
+<th>TIP</th>
+<th>IMPORTANT</th>
+<th>CAUTION</th>
+<th>WARNING</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+
+<td>
+
+> [!NOTE]
+> This is a note.
+
+</td>
+
+<td>
+
+> [!TIP]
+> This is a tip.
+
+</td>
+
+<td>
+
+> [!IMPORTANT]
+> This is important.
+
+</td>
+
+<td>
+
+> [!CAUTION]
+> This is a caution.
+
+</td>
+
+<td>
+
+> [!WARNING]
+> This is a warning.
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+> [!NOTE]<br>This is a one-liner note.
+
+</td>
+
+<td>
+
+> [!TIP]<br>This is a one-liner tip.
+
+</td>
+
+<td>
+
+> [!IMPORTANT]<br>This is important (one-liner).
+
+</td>
+
+<td>
+
+> [!CAUTION]<br>This is a one-liner caution.
+
+</td>
+
+<td>
+
+> [!WARNING]<br>This is a one-liner warning.
+
+</td>
+
+</tr>
+
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr>
+
+<th>Header</th>
+
+<th>
+
+> [!NOTE]<br>This is a one-liner note.
+
+</th>
+
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Content</td>
+<td>NOTE</td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<thead>
+<tr>
+<th align="left">Left-aligned</th>
+<th align="center">Center-aligned</th>
+<th align="right">Right-aligned</th>
+</tr>
+</thead>
+<tbody>
+
+<tr>
+
+<td align="left">
+
+> [!NOTE]
+> This is a note.
+
+> [!NOTE]<br>This is a one-liner note.
+
+</td>
+
+<td align="center">
+
+> [!NOTE]
+> This is a note.
+
+> [!NOTE]<br>This is a one-liner note.
+
+</td>
+
+<td align="right">
+
+> [!NOTE]
+> This is a note.
+
+> [!NOTE]<br>This is a one-liner note.
+
+</td>
+
+</tr>
+
+<tr>
+
+<td align="left">
+
+> [!TIP]
+> This is a tip.
+
+> [!TIP]<br>This is a one-liner tip.
+
+</td>
+
+<td align="center">
+
+> [!TIP]
+> This is a tip.
+
+> [!TIP]<br>This is a one-liner tip.
+
+</td>
+
+<td align="right">
+
+> [!TIP]
+> This is a tip.
+
+> [!TIP]<br>This is a one-liner tip.
+
+</td>
+
+</tr>
+
+<tr>
+
+<td align="left">
+
+> [!IMPORTANT]
+> This is important.
+
+> [!IMPORTANT]<br>This is important (one-liner).
+
+</td>
+
+<td align="center">
+
+> [!IMPORTANT]
+> This is important.
+
+> [!IMPORTANT]<br>This is important (one-liner).
+
+</td>
+
+<td align="right">
+
+> [!IMPORTANT]
+> This is important.
+
+> [!IMPORTANT]<br>This is important (one-liner).
+
+</td>
+
+</tr>
+
+<tr>
+
+<td align="left">
+
+> [!CAUTION]
+> This is a caution.
+
+> [!CAUTION]<br>This is a one-liner caution.
+
+</td>
+
+<td align="center">
+
+> [!CAUTION]
+> This is a caution.
+
+> [!CAUTION]<br>This is a one-liner caution.
+
+</td>
+
+<td align="right">
+
+> [!CAUTION]
+> This is a caution.
+
+> [!CAUTION]<br>This is a one-liner caution.
+
+</td>
+
+</tr>
+
+<tr>
+
+<td align="left">
+
+> [!WARNING]
+> This is a warning.
+
+> [!WARNING]<br>This is a one-liner warning.
+
+</td>
+
+<td align="center">
+
+> [!WARNING]
+> This is a warning.
+
+> [!WARNING]<br>This is a one-liner warning.
+
+</td>
+
+<td align="right">
+
+> [!WARNING]
+> This is a warning.
+
+> [!WARNING]<br>This is a one-liner warning.
+
+</td>
+
+</tr>
+
+</tbody>
+</table>
+
+> [!NOTE]
+> <table>
+> <tr>
+> <td>
+
+> [!NOTE]
+> This is a note.
+
+> </td>
+> </tr>
+> </table>
+
+### with MathJax
+> [!NOTE]
+> <table>
+> <tr>
+> <td>
+> $\LaTeX$
+> </td>
+> </tr>
+> </table>
+
+> [!NOTE]
+> <table><tr><td>$\LaTeX$</td></tr></table>
+
+> [!NOTE]
+> <table>
+> <tr>
+> <td>
+> $$\LaTeX$$
+> </td>
+> </tr>
+> </table>
+
+> [!NOTE]
+> <table><tr><td>$$\LaTeX$$</td></tr></table>
+
+> [!NOTE]
+> <table>
+> <tr>
+> <td>
+> $$
+> \LaTeX
+> $$
+> </td>
+> </tr>
+> </table>
+
+> [!NOTE]
+> <table>
+> <tr>
+> <td>
+> 
+> $$
+> \LaTeX
+> $$
+> 
+> </td>
+> </tr>
+> </table>
+
+> [!NOTE]
+> <table>
+> <tr>
+> <td>
+> ```math
+> \LaTeX
+> ```
+> </td>
+> </tr>
+> </table>
+
+> [!NOTE]
+> <table>
+> <tr>
+> <td>
+> 
+> ```math
+> \LaTeX
+> ```
+> 
+> </td>
+> </tr>
+> </table>
+
+<table>
+<tr>
+<td>
+
+$\LaTeX$
+> [!NOTE]
+> This is a note.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+$$\LaTeX$$
+> [!NOTE]
+> This is a note.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+$$
+\LaTeX
+$$
+> [!NOTE]
+> This is a note.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+```math
+\LaTeX
+```
+> [!NOTE]
+> This is a note.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+$\LaTeX$
+> [!NOTE]<br>This is a one-liner note.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+$$\LaTeX$$
+> [!NOTE]<br>This is a one-liner note.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+$$
+\LaTeX
+$$
+> [!NOTE]<br>This is a one-liner note.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+```math
+\LaTeX
+```
+> [!NOTE]<br>This is a one-liner note.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+> [!NOTE]
+> $\LaTeX$
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+> [!NOTE]
+> $$\LaTeX$$
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+> [!NOTE]
+> $$
+> \LaTeX
+> $$
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+> [!NOTE]
+> ```math
+> \LaTeX
+> ```
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+> [!NOTE]<br>$\LaTeX$
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
+> [!NOTE]<br>$$\LaTeX$$
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+
+<td>
+
+> [!NOTE]
+> This is a note.
+
+</td>
+
+<td>
+
+$\LaTeX$
+
+</td>
+
+</tr>
+</table>
+
+<table>
+<tr>
+
+<td>
+
+> [!NOTE]
+> This is a note.
+
+</td>
+
+<td>
+
+$$\LaTeX$$
+
+</td>
+
+</tr>
+</table>
+
+<table>
+<tr>
+
+<td>
+
+> [!NOTE]
+> This is a note.
+
+</td>
+
+<td>
+
+$$
+\LaTeX
+$$
+
+</td>
+
+</tr>
+</table>
+
+<table>
+<tr>
+
+<td>
+
+> [!NOTE]
+> This is a note.
+
+</td>
+
+<td>
+
+```math
+\LaTeX
+```
+
+</td>
+
+</tr>
+</table>
+
+<table>
+<tr>
+
+<td>
+
+> [!NOTE]<br>This is a one-liner note.
+
+</td>
+
+<td>
+
+$\LaTeX$
+
+</td>
+
+</tr>
+</table>
+
+<table>
+<tr>
+
+<td>
+
+> [!NOTE]<br>This is a one-liner note.
+
+</td>
+
+<td>
+
+$$\LaTeX$$
+
+</td>
+
+</tr>
+</table>
+
+<table>
+<tr>
+
+<td>
+
+> [!NOTE]<br>This is a one-liner note.
+
+</td>
+
+<td>
+
+$$
+\LaTeX
+$$
+
+</td>
+
+</tr>
+</table>
+
+<table>
+<tr>
+
+<td>
+
+> [!NOTE]<br>This is a one-liner note.
+
+</td>
+
+<td>
+
+```math
+\LaTeX
+```
+
+</td>
+
+</tr>
+</table>
+
+<table>
+
+<tr>
+<td>
+
+> [!NOTE]
+> This is a note.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+$\LaTeX$
+
+</td>
+</tr>
+
+</table>
+
+<table>
+
+<tr>
+<td>
+
+> [!NOTE]
+> This is a note.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+$$\LaTeX$$
+
+</td>
+</tr>
+
+</table>
+
+<table>
+
+<tr>
+<td>
+
+> [!NOTE]
+> This is a note.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+$$
+\LaTeX
+$$
+
+</td>
+</tr>
+
+</table>
+
+<table>
+
+<tr>
+<td>
+
+> [!NOTE]
+> This is a note.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+```math
+\LaTeX
+```
+
+</td>
+</tr>
+
+</table>
+
+<table>
+
+<tr>
+<td>
+
+> [!NOTE]<br>This is a one-liner note.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+$\LaTeX$
+
+</td>
+</tr>
+
+</table>
+
+<table>
+
+<tr>
+<td>
+
+> [!NOTE]<br>This is a one-liner note.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+$$\LaTeX$$
+
+</td>
+</tr>
+
+</table>
+
+<table>
+
+<tr>
+<td>
+
+> [!NOTE]<br>This is a one-liner note.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+$$
+\LaTeX
+$$
+
+</td>
+</tr>
+
+</table>
+
+<table>
+
+<tr>
+<td>
+
+> [!NOTE]<br>This is a one-liner note.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+```math
+\LaTeX
+```
+
+</td>
+</tr>
+
+</table>
+
+## `<div>`
+
+### `<div>` in alerts
+> [!NOTE]
+> This is a note.
+> <div align="center">
+> This is inside `\<div\>`.
+> </div>
+
+> [!NOTE]
+> <div align="center">
+> This is inside `\<div\>`.
+> </div>
+
+> [!NOTE]
+> <div align="center">This is inside `\<div\>`.</div>
+
+> [!NOTE]<br>This is a one-liner note.<br><div align="center">This is inside `<div>`.</div>
+
+> [!NOTE]<br>This is a one-liner note.<div align="center">This is inside `<div>`.</div>
+
+> [!NOTE]<br><div align="center">This is inside `<div>`.</div>
+
+### alerts in `<div>` (broken since 28 Nov 2023?)
+<div align="center">
+> [!NOTE]
+> This is a note.
+</div>
+
+<div align="center">
+
+> [!NOTE]
+> This is a note.
+
+</div>
+
+<div align="center">
+> [!NOTE]
+> This is a note.
+> <div align="right">
+> This is inside `\<div\>`.
+> </div>
+</div>
+
+<div align="center">
+
+> [!NOTE]
+> This is a note.
+> <div align="right">
+> This is inside `\<div\>`.
+> </div>
+
+</div>
+
+<div align="center">
+> [!NOTE]<br>This is a one-liner note.
+</div>
+
+<div align="center">
+
+> [!NOTE]<br>This is a one-liner note.
+
+</div>
+
+<div align="center">
+> [!NOTE]<br>This is a one-liner note.<br><div align="right">This is inside `<div>`.</div>
+</div>
+
+<div align="center">
+
+> [!NOTE]<br>This is a one-liner note.<br><div align="right">This is inside `<div>`.</div>
+
+</div>
+
+<div align="center">> [!NOTE]<br>This is a one-liner note.</div>
+
+<div align="center">> [!NOTE]<br>This is a one-liner note.<br><div align="right">This is inside `<div>`.</div></div>
