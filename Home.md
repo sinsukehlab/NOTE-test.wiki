@@ -3,6 +3,7 @@ Welcome to the NOTE-test wiki!
 # `[!NOTE]` test in Wiki
 
 ## Simple alerts
+
 > [!NOTE]
 > This is a note.
 
@@ -49,6 +50,7 @@ Broken since 14 Nov 2023
 > This is a note.
 
 ## nested alerts
+
 > [!NOTE]
 > This is a note.
 >> [!NOTE]
@@ -122,6 +124,7 @@ Broken since 14 Nov 2023
 ## block quote
 
 ### alerts in quotes (broken since 14 Nov 2023)
+
 > This breaks the syntax.
 > [!NOTE]
 > This is a note.
@@ -211,6 +214,7 @@ Broken since 14 Nov 2023
 > [!NOTE]<br>This is a one-liner note (broken).
 
 ### quotes in alerts
+
 > [!NOTE]
 > This is a note.
 >> This is indented (`>>`).
@@ -248,6 +252,7 @@ Broken since 14 Nov 2023
 > > > This is a quote (`> > > `).
 
 ## thematic break and setext heading
+
 > [!NOTE]
 > This is a note (broken).
 > ---
@@ -360,6 +365,7 @@ Broken since 14 Nov 2023
 > [!NOTE]<br><hr />
 
 ## code block
+
 simple indented code block
 
     fn main () {
@@ -427,6 +433,7 @@ fn main () {
 > ```
 
 ## MathJax (directly supported since 14 Nov 2023)
+
 > [!NOTE]
 > This is a note.
 > $\LaTeX$
@@ -477,6 +484,36 @@ fn main () {
 
 > [!NOTE]
 > This is a note.
+> $$ \LaTeX $$
+
+> [!NOTE]
+> This is a note.
+> 
+> $$ \LaTeX $$
+
+> [!NOTE]
+> $$ \LaTeX $$
+
+> [!NOTE]
+> This is a note.
+> $$
+> \LaTeX
+> $$
+
+> [!NOTE]
+> This is a note.
+> 
+> $$
+> \LaTeX
+> $$
+
+> [!NOTE]
+> $$
+> \LaTeX
+> $$
+
+> [!NOTE]
+> This is a note.
 > ```math
 > \LaTeX
 > ```
@@ -489,6 +526,7 @@ fn main () {
 ## list
 
 ### alerts in lists (broken since 14 Nov 2023)
+
 - This is a bullet list with `-`.
   > [!NOTE]
   > This is a note.
@@ -635,6 +673,7 @@ fn main () {
     > This is a note.
 
 ### lists in alerts
+
 > [!NOTE]
 > This is a note.
 > - This is a bullet list with `-`.
@@ -803,6 +842,7 @@ fn main () {
 ## table (GitHub Flavored Markdown)
 
 ### tables in alerts
+
 > [!NOTE]
 > | Header 1 | Header 2 |
 > | --- | --- |
@@ -853,6 +893,7 @@ fn main () {
 ## `<table>`
 
 ### `<table>` in alerts
+
 > [!NOTE]
 > This is a note.
 > <table>
@@ -1457,6 +1498,7 @@ fn main () {
 > </table>
 
 ### with MathJax
+
 > [!NOTE]
 > <table>
 > <tr>
@@ -2028,6 +2070,7 @@ $$
 ## `<div>`
 
 ### `<div>` in alerts
+
 > [!NOTE]
 > This is a note.
 > <div align="center">
@@ -2049,6 +2092,7 @@ $$
 > [!NOTE]<br><div align="center">This is inside `<div>`.</div>
 
 ### alerts in `<div>` (broken since 28 Nov 2023?)
+
 <div align="center">
 > [!NOTE]
 > This is a note.
@@ -2102,3 +2146,823 @@ $$
 <div align="center">> [!NOTE]<br>This is a one-liner note.</div>
 
 <div align="center">> [!NOTE]<br>This is a one-liner note.<br><div align="right">This is inside <code>&lt;div&gt;</code>.</div></div>
+
+## `<html>`
+
+<html>html</html>
+
+<html>
+<head>
+head
+</head>
+<body>
+body
+</body>
+</html>
+
+### `<html>` in alerts
+
+> [!NOTE]
+> This is a note.
+> <html>This is inside <code>&lt;html&gt;</code>.</html>
+
+> [!NOTE]
+> <html>This is inside <code>&lt;html&gt;</code>.</html>
+
+> [!NOTE]<br>This is a one-liner note.<br><html>This is inside `<html>`.</html>
+
+> [!NOTE]<br>This is a one-liner note.<html>This is inside `<html>`.</html>
+
+> [!NOTE]<br><html>This is inside `<html>`.</html>
+
+> [!NOTE]
+> <html>
+> This is inside <code>&lt;html&gt;</code>.
+> </html>
+
+> [!NOTE]
+> <html>
+> <head>
+> This is inside <code>&lt;html&gt;&lt;head&gt;</code>.
+> </head>
+> <body>
+> This is inside <code>&lt;html&gt;&lt;body&gt;</code>.
+> </body>
+> </html>
+
+### alerts in `<html>`
+
+<html>
+> [!NOTE]
+> This is a note.
+</html>
+
+<html>
+
+> [!NOTE]
+> This is a note.
+
+</html>
+
+<html>
+> [!NOTE]
+> This is a note.
+> <html>
+> This is inside <code>&lt;html&gt;</code>.
+> </html>
+</html>
+
+<html>
+
+> [!NOTE]
+> This is a note.
+> <html>
+> This is inside <code>&lt;html&gt;</code>.
+> </html>
+
+</html>
+
+<html>
+> [!NOTE]<br>This is a one-liner note.
+</html>
+
+<html>
+
+> [!NOTE]<br>This is a one-liner note.
+
+</html>
+
+<html>> [!NOTE]<br>This is a one-liner note.</html>
+
+<html>
+> [!NOTE]<br>This is a one-liner note.<br><html>This is inside <code>&lt;html&gt;</code>.</html>
+</html>
+
+<html>
+
+> [!NOTE]<br>This is a one-liner note.<br><html>This is inside `<html>`.</html>
+
+</html>
+
+<html>> [!NOTE]<br>This is a one-liner note.<br><html>This is inside <code>&lt;html&gt;</code>.</html></html>
+
+<html>
+
+> [!NOTE]
+> This is a note.
+> <head>
+> This is inside <code>&lt;head&gt;</code>.
+> </head>
+> <body>
+> This is inside <code>&lt;body&gt;</code>.
+> </body>
+
+</html>
+
+<html>
+
+> [!NOTE]<br>This is a one-liner note.<br><head>This is inside `<head>`.</head><br><body>This is inside `<body>`.</body>
+
+</html>
+
+## `<head>`
+
+<head>head</head>
+
+<head>
+<title>
+title
+</title>
+</head>
+
+### `<head>` in alerts
+
+> [!NOTE]
+> This is a note.
+> <head>This is inside <code>&lt;head&gt;</code>.</head>
+
+> [!NOTE]
+> <head>This is inside <code>&lt;head&gt;</code>.</head>
+
+> [!NOTE]<br>This is a one-liner note.<br><head>This is inside `<head>`.</head>
+
+> [!NOTE]<br>This is a one-liner note.<head>This is inside `<head>`.</head>
+
+> [!NOTE]<br><head>This is inside `<head>`.</head>
+
+> [!NOTE]
+> <head>
+> This is inside <code>&lt;head&gt;</code>.
+> </head>
+
+> [!NOTE]
+> <head>
+> <title>
+> This is inside <code>&lt;head&gt;&lt;title&gt;</code>.
+> </title>
+> </head>
+
+### alerts in `<head>`
+
+<head>
+> [!NOTE]
+> This is a note.
+</head>
+
+<head>
+
+> [!NOTE]
+> This is a note.
+
+</head>
+
+<head>
+> [!NOTE]
+> This is a note.
+> <head>
+> This is inside <code>&lt;head&gt;</code>.
+> </head>
+</head>
+
+<head>
+
+> [!NOTE]
+> This is a note.
+> <head>
+> This is inside <code>&lt;head&gt;</code>.
+> </head>
+
+</head>
+
+<head>
+> [!NOTE]<br>This is a one-liner note.
+</head>
+
+<head>
+
+> [!NOTE]<br>This is a one-liner note.
+
+</head>
+
+<head>> [!NOTE]<br>This is a one-liner note.</head>
+
+<head>
+> [!NOTE]<br>This is a one-liner note.<br><head>This is inside <code>&lt;head&gt;</code>.</head>
+</head>
+
+<head>
+
+> [!NOTE]<br>This is a one-liner note.<br><head>This is inside `<head>`.</head>
+
+</head>
+
+<head>> [!NOTE]<br>This is a one-liner note.<br><head>This is inside <code>&lt;head&gt;</code>.</head></head>
+
+## `<title>` (not supported)
+
+<title>title</title>
+
+<title>
+<p>
+paragraph test
+</p>
+</title>
+
+### `<title>` in alerts
+
+> [!NOTE]
+> This is a note.
+> <title>This is inside <code>&lt;title&gt;</code>.</title>
+
+> [!NOTE]
+> <title>This is inside <code>&lt;title&gt;</code>.</title>
+
+> [!NOTE]<br>This is a one-liner note.<br><title>This is inside `<title>`.</title>
+
+> [!NOTE]<br>This is a one-liner note.<title>This is inside `<title>`.</title>
+
+> [!NOTE]<br><title>This is inside `<title>`.</title>
+
+> [!NOTE]
+> <title>
+> This is inside <code>&lt;title&gt;</code>.
+> </title>
+
+> [!NOTE]
+> <title>
+> <p>
+> This is inside <code>&lt;title&gt;&lt;p&gt;</code>.
+> </p>
+> </title>
+
+### alerts in `<title>`
+
+<title>
+> [!NOTE]
+> This is a note.
+</title>
+
+<title>
+
+> [!NOTE]
+> This is a note.
+
+</title>
+
+<title>
+> [!NOTE]
+> This is a note.
+> <title>
+> This is inside <code>&lt;title&gt;</code>.
+> </title>
+</title>
+
+<title>
+
+> [!NOTE]
+> This is a note.
+> <title>
+> This is inside <code>&lt;title&gt;</code>.
+> </title>
+
+</title>
+
+<title>
+> [!NOTE]<br>This is a one-liner note.
+</title>
+
+<title>
+
+> [!NOTE]<br>This is a one-liner note.
+
+</title>
+
+<title>> [!NOTE]<br>This is a one-liner note.</title>
+
+<title>
+> [!NOTE]<br>This is a one-liner note.<br><title>This is inside <code>&lt;title&gt;</code>.</title>
+</title>
+
+<title>
+
+> [!NOTE]<br>This is a one-liner note.<br><title>This is inside `<title>`.</title>
+
+</title>
+
+<title>> [!NOTE]<br>This is a one-liner note.<br><title>This is inside <code>&lt;title&gt;</code>.</title></title>
+
+## `<meta>`
+
+<meta charset="utf-8" />
+
+<meta>meta test</meta>
+
+> [!NOTE]
+> This is a note.
+> <meta charset="utf-8" />
+
+> [!NOTE]
+> <meta charset="utf-8" />
+
+> [!NOTE]<br>This is a one-liner note.<br><meta charset="utf-8" />
+
+> [!NOTE]<br>This is a one-liner note.<meta charset="utf-8" />
+
+> [!NOTE]<br><meta charset="utf-8" />
+
+> [!NOTE]
+> This is a note.
+> <meta>This is inside <code>&lt;meta&gt;</code>.</meta>
+
+> [!NOTE]
+> <meta>This is inside <code>&lt;meta&gt;</code>.</meta>
+
+> [!NOTE]<br>This is a one-liner note.<br><meta>This is inside `<meta>`.</meta>
+
+> [!NOTE]<br>This is a one-liner note.<meta>This is inside `<meta>`.</meta>
+
+> [!NOTE]<br><meta>This is inside `<meta>`.</meta>
+
+## `<base>`
+
+<base href="https://github.com/" />
+
+<base>base test</base>
+
+> [!NOTE]
+> This is a note.
+> <base href="https://github.com/" />
+
+> [!NOTE]
+> <base href="https://github.com/" />
+
+> [!NOTE]<br>This is a one-liner note.<br><base href="https://github.com/" />
+
+> [!NOTE]<br>This is a one-liner note.<base href="https://github.com/" />
+
+> [!NOTE]<br><base href="https://github.com/" />
+
+> [!NOTE]
+> This is a note.
+> <base>This is inside <code>&lt;base&gt;</code>.</base>
+
+> [!NOTE]
+> <base>This is inside <code>&lt;base&gt;</code>.</base>
+
+> [!NOTE]<br>This is a one-liner note.<br><base>This is inside `<base>`.</base>
+
+> [!NOTE]<br>This is a one-liner note.<base>This is inside `<base>`.</base>
+
+> [!NOTE]<br><base>This is inside `<base>`.</base>
+
+## `<link>`
+
+<link rel="fluid-icon" href="https://github.com/fluidicon.png" title="GitHub" />
+
+<link>link test</link>
+
+> [!NOTE]
+> This is a note.
+> <link rel="fluid-icon" href="https://github.com/fluidicon.png" title="GitHub" />
+
+> [!NOTE]
+> <link rel="fluid-icon" href="https://github.com/fluidicon.png" title="GitHub" />
+
+> [!NOTE]<br>This is a one-liner note.<br><link rel="fluid-icon" href="https://github.com/fluidicon.png" title="GitHub" />
+
+> [!NOTE]<br>This is a one-liner note.<link rel="fluid-icon" href="https://github.com/fluidicon.png" title="GitHub" />
+
+> [!NOTE]<br><link rel="fluid-icon" href="https://github.com/fluidicon.png" title="GitHub" />
+
+> [!NOTE]
+> This is a note.
+> <link>This is inside <code>&lt;link&gt;</code>.</link>
+
+> [!NOTE]
+> <link>This is inside <code>&lt;link&gt;</code>.</link>
+
+> [!NOTE]<br>This is a one-liner note.<br><link>This is inside `<link>`.</link>
+
+> [!NOTE]<br>This is a one-liner note.<link>This is inside `<link>`.</link>
+
+> [!NOTE]<br><link>This is inside `<link>`.</link>
+
+## `<style>` (not supported)
+
+<style>
+  p {
+    color: #26b72b;
+  }
+</style>
+
+<p>paragraph</p>
+
+### `<style>` in alerts
+
+> [!NOTE]
+> This is a note.
+> <style>This is inside <code>&lt;style&gt;</code>.</style>
+
+> [!NOTE]
+> <style>This is inside <code>&lt;style&gt;</code>.</style>
+
+> [!NOTE]<br>This is a one-liner note.<br><style>This is inside `<style>`.</style>
+
+> [!NOTE]<br>This is a one-liner note.<style>This is inside `<style>`.</style>
+
+> [!NOTE]<br><style>This is inside `<style>`.</style>
+
+> [!NOTE]
+> <style>
+> This is inside <code>&lt;style&gt;</code>.
+> </style>
+
+> [!NOTE]
+> This is a note.
+> <style>
+>   p {
+>     color: red;
+>   }
+> </style>
+> <p>This is a paragraph.</p>
+
+### alerts in `<style>`
+
+<style>
+> [!NOTE]
+> This is a note.
+</style>
+
+<style>
+
+> [!NOTE]
+> This is a note.
+
+</style>
+
+<style>
+> [!NOTE]
+> This is a note.
+> <style>
+> This is inside <code>&lt;style&gt;</code>.
+> </style>
+</style>
+
+<style>
+
+> [!NOTE]
+> This is a note.
+> <style>
+> This is inside <code>&lt;style&gt;</code>.
+> </style>
+
+</style>
+
+<style>
+> [!NOTE]<br>This is a one-liner note.
+</style>
+
+<style>
+
+> [!NOTE]<br>This is a one-liner note.
+
+</style>
+
+<style>> [!NOTE]<br>This is a one-liner note.</style>
+
+<style>
+> [!NOTE]<br>This is a one-liner note.<br><style>This is inside <code>&lt;style&gt;</code>.</style>
+</style>
+
+<style>
+
+> [!NOTE]<br>This is a one-liner note.<br><style>This is inside `<style>`.</style>
+
+</style>
+
+<style>> [!NOTE]<br>This is a one-liner note.<br><style>This is inside <code>&lt;style&gt;</code>.</style></style>
+
+## `<body>`
+
+<body>body</body>
+
+<body>
+<p>
+body paragraph
+</p>
+</body>
+
+### `<body>` in alerts
+
+> [!NOTE]
+> This is a note.
+> <body>This is inside <code>&lt;body&gt;</code>.</body>
+
+> [!NOTE]
+> <body>This is inside <code>&lt;body&gt;</code>.</body>
+
+> [!NOTE]<br>This is a one-liner note.<br><body>This is inside `<body>`.</body>
+
+> [!NOTE]<br>This is a one-liner note.<body>This is inside `<body>`.</body>
+
+> [!NOTE]<br><body>This is inside `<body>`.</body>
+
+> [!NOTE]
+> <body>
+> This is inside <code>&lt;body&gt;</code>.
+> </body>
+
+> [!NOTE]
+> <body>
+> <p>
+> This is inside <code>&lt;body&gt;&lt;p&gt;</code>.
+> </p>
+> </body>
+
+### alerts in `<body>`
+
+<body>
+> [!NOTE]
+> This is a note.
+</body>
+
+<body>
+
+> [!NOTE]
+> This is a note.
+
+</body>
+
+<body>
+> [!NOTE]
+> This is a note.
+> <body>
+> This is inside <code>&lt;body&gt;</code>.
+> </body>
+</body>
+
+<body>
+
+> [!NOTE]
+> This is a note.
+> <body>
+> This is inside <code>&lt;body&gt;</code>.
+> </body>
+
+</body>
+
+<body>
+> [!NOTE]<br>This is a one-liner note.
+</body>
+
+<body>
+
+> [!NOTE]<br>This is a one-liner note.
+
+</body>
+
+<body>> [!NOTE]<br>This is a one-liner note.</body>
+
+<body>
+> [!NOTE]<br>This is a one-liner note.<br><body>This is inside <code>&lt;body&gt;</code>.</body>
+</body>
+
+<body>
+
+> [!NOTE]<br>This is a one-liner note.<br><body>This is inside `<body>`.</body>
+
+</body>
+
+<body>> [!NOTE]<br>This is a one-liner note.<br><body>This is inside <code>&lt;body&gt;</code>.</body></body>
+
+<body>
+
+> [!NOTE]
+> This is a note.
+> <p>
+> This is inside <code>&lt;p&gt;</code>.
+> </p>
+
+</body>
+
+<body>
+
+> [!NOTE]<br>This is a one-liner note.<br><p>This is inside `<p>`.</p>
+
+</body>
+
+## `<header>`
+
+<header>header</header>
+
+<header>
+<h4>Page Title</h4>
+<img src="https://github.com/fluidicon.png" alt="GitHub fluid icon" />
+</header>
+
+### `<header>` in alerts
+
+> [!NOTE]
+> This is a note.
+> <header>This is inside <code>&lt;header&gt;</code>.</header>
+
+> [!NOTE]
+> <header>This is inside <code>&lt;header&gt;</code>.</header>
+
+> [!NOTE]<br>This is a one-liner note.<br><header>This is inside `<header>`.</header>
+
+> [!NOTE]<br>This is a one-liner note.<header>This is inside `<header>`.</header>
+
+> [!NOTE]<br><header>This is inside `<header>`.</header>
+
+> [!NOTE]
+> <header>
+> This is inside <code>&lt;header&gt;</code>.
+> </header>
+
+> [!NOTE]
+> <header>
+> <h4>
+> This is inside <code>&lt;header&gt;&lt;h4&gt;</code>.
+> </h4>
+> <img src="https://github.com/fluidicon.png" alt="GitHub fluid icon" />
+> </header>
+
+### alerts in `<header>`
+
+<header>
+> [!NOTE]
+> This is a note.
+</header>
+
+<header>
+
+> [!NOTE]
+> This is a note.
+
+</header>
+
+<header>
+> [!NOTE]
+> This is a note.
+> <header>
+> This is inside <code>&lt;header&gt;</code>.
+> </header>
+</header>
+
+<header>
+
+> [!NOTE]
+> This is a note.
+> <header>
+> This is inside <code>&lt;header&gt;</code>.
+> </header>
+
+</header>
+
+<header>
+> [!NOTE]<br>This is a one-liner note.
+</header>
+
+<header>
+
+> [!NOTE]<br>This is a one-liner note.
+
+</header>
+
+<header>> [!NOTE]<br>This is a one-liner note.</header>
+
+<header>
+> [!NOTE]<br>This is a one-liner note.<br><header>This is inside <code>&lt;header&gt;</code>.</header>
+</header>
+
+<header>
+
+> [!NOTE]<br>This is a one-liner note.<br><header>This is inside `<header>`.</header>
+
+</header>
+
+<header>> [!NOTE]<br>This is a one-liner note.<br><header>This is inside <code>&lt;header&gt;</code>.</header></header>
+
+<header>
+
+> [!NOTE]
+> This is a note.
+> <h4>
+> This is inside <code>&lt;h4&gt;</code>.
+> </h4>
+
+</header>
+
+<header>
+
+> [!NOTE]<br>This is a one-liner note.<br><h4>This is inside `<h4>`.</h4>
+
+</header>
+
+## `<footer>`
+
+<footer>footer</footer>
+
+<footer>
+<p>&copy; 2024 sinsukehlab</p>
+</footer>
+
+### `<footer>` in alerts
+
+> [!NOTE]
+> This is a note.
+> <footer>This is inside <code>&lt;footer&gt;</code>.</footer>
+
+> [!NOTE]
+> <footer>This is inside <code>&lt;footer&gt;</code>.</footer>
+
+> [!NOTE]<br>This is a one-liner note.<br><footer>This is inside `<footer>`.</footer>
+
+> [!NOTE]<br>This is a one-liner note.<footer>This is inside `<footer>`.</footer>
+
+> [!NOTE]<br><footer>This is inside `<footer>`.</footer>
+
+> [!NOTE]
+> <footer>
+> This is inside <code>&lt;footer&gt;</code>.
+> </footer>
+
+> [!NOTE]
+> <footer>
+> <p>
+> This is inside <code>&lt;footer&gt;&lt;p&gt;</code>.
+> </p>
+> </footer>
+
+### alerts in `<footer>`
+
+<footer>
+> [!NOTE]
+> This is a note.
+</footer>
+
+<footer>
+
+> [!NOTE]
+> This is a note.
+
+</footer>
+
+<footer>
+> [!NOTE]
+> This is a note.
+> <footer>
+> This is inside <code>&lt;footer&gt;</code>.
+> </footer>
+</footer>
+
+<footer>
+
+> [!NOTE]
+> This is a note.
+> <footer>
+> This is inside <code>&lt;footer&gt;</code>.
+> </footer>
+
+</footer>
+
+<footer>
+> [!NOTE]<br>This is a one-liner note.
+</footer>
+
+<footer>
+
+> [!NOTE]<br>This is a one-liner note.
+
+</footer>
+
+<footer>> [!NOTE]<br>This is a one-liner note.</footer>
+
+<footer>
+> [!NOTE]<br>This is a one-liner note.<br><footer>This is inside <code>&lt;footer&gt;</code>.</footer>
+</footer>
+
+<footer>
+
+> [!NOTE]<br>This is a one-liner note.<br><footer>This is inside `<footer>`.</footer>
+
+</footer>
+
+<footer>> [!NOTE]<br>This is a one-liner note.<br><footer>This is inside <code>&lt;footer&gt;</code>.</footer></footer>
+
+<footer>
+
+> [!NOTE]
+> This is a note.
+> <p>
+> This is inside <code>&lt;p&gt;</code>.
+> </p>
+
+</footer>
+
+<footer>
+
+> [!NOTE]<br>This is a one-liner note.<br><p>This is inside `<p>`.</p>
+
+</footer>
